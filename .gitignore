@@ -1,0 +1,14 @@
+.env
+*.key
+*.pem
+
+__pycache__/
+*.pyc
+.DS_Store
+
+data/*.pkl
+data/*.npy
+data/*.parquet
+data/deep_research_context.txt
+data/pdfs/
+reports/
